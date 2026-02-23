@@ -23,6 +23,7 @@ cat << "EOF"
 
 EOF
 echo -e "${RESET}"
+echo -e "${CYAN}[+] Author: @VillaRoot${RESET}"
 sleep 1
 
 # Fake module loading animation
